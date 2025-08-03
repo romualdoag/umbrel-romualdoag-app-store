@@ -1,16 +1,13 @@
 manifestVersion: 1
-id: sparkles-hello-world
-name: Hello World
-tagline: Replace this tagline with your app's tagline
-icon: https://svgur.com/i/mvA.svg
-category: Development
-version: "1.0.0"
-port: 4000
+id: romualdoag-split-pro
+name: Split-Pro
+tagline: split-pro
+icon: https://camo.githubusercontent.com/bbce4a41ae2f5247dc2c5fba049f341dff9a1ccb68290c3de3c3511ca82e9d96/68747470733a2f2f73706c697470726f2e6170702f6c6f676f5f636972636c652e706e67
+category: finance
+version: "1.4.7"
+port: 3000
 description: >-
-  Add your app's description here.
-
-
-  You can also add newlines!
+  Splitwise Self Hosted Alternative
 
 developer: Umbrel
 website: https://umbrel.com
